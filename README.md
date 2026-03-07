@@ -3,7 +3,7 @@
 
 PhD Candidate in **Biorobotics** at the **Sant'Anna School of Advanced Studies (Pisa)**.
 
-My research investigates **neural dynamics and information processing in biological nervous systems**, with the goal of designing **computationally efficient AI systems and sensing technologies**.
+My research investigates **neural dynamics and information processing in biological nervous systems**, with the goal of designing **computationally efficient AI systems** and **sensing technologies**.
 
 I work at the intersection of:
 
@@ -67,7 +67,7 @@ Graduated **110/110 cum laude**
 
 ## Research Visits
 
-- **Institute of Neuroinformatics (UZH & ETH Zurich)** (2024)
+- **Institute of Neuroinformatics - UZH & ETH Zurich** (2024)
   Neuromorphic SNN implementation with Prof. [Giacomo Indiveri](https://scholar.google.com/citations?user=kdHjCAMAAAAJ&hl=it&oi=ao)
 
 - **Forschungszentrum Jülich – Peter Grünberg Institute** (2025)
