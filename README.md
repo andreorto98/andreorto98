@@ -13,7 +13,10 @@ I work at the intersection of:
 - Bioinspired robotics
 - Efficient machine learning
 
-My publications are available on my **Google Scholar** profile: [[scholar](https://scholar.google.com/citations?user=VAgvOyYAAAAJ&hl=it&oi=ao)] 
+I am currently a PhD student under the supervision of Prof [Calogero Maria Oddo](https://scholar.google.com/citations?user=y1rffgkAAAAJ&hl=it&oi=ao) and Prof [Alberto Mazzoni](https://scholar.google.com/citations?user=b4tE6ScAAAAJ&hl=it&oi=ao) at the NeuroRoboticTouch Lab (Sant'Anna School of Advanced Studies). 
+
+My publications are available on my **Google Scholar** profile: [[scholar](https://scholar.google.com/citations?user=VAgvOyYAAAAJ&hl=it&oi=ao)].
+
 Most of the research code I contribute to is released through the **NeuroRobotic Touch laboratory GitHub organization**: [[github](https://github.com/Neuro-Robotic-Touch-Laboratory/)] (see below)
 
 ---
@@ -42,7 +45,7 @@ Most of the research code I contribute to is released through the **NeuroRobotic
 
 I am the main author to several repositories developed within my research group, including projects related to:
 - Efficient decoding of tactile stimuli on soft electronic skin: [[github](https://github.com/Neuro-Robotic-Touch-Laboratory/Energy-Efficient-Touch-Localization)]
-- Efficient sEMG decoding on the [[emg2qwerty](https://github.com/facebookresearch/emg2qwerty)] dataset: [[github](https://github.com/Neuro-Robotic-Touch-Laboratory/hybrid-networks-emg2qwerty)]
+- Efficient sEMG decoding on the [emg2qwerty](https://github.com/facebookresearch/emg2qwerty) dataset: [[github](https://github.com/Neuro-Robotic-Touch-Laboratory/hybrid-networks-emg2qwerty)]
 - Characterization of Thermal Effects on Sensorized e-Skins with Rayleigh Backscattering Optical Fiber: [[github](https://github.com/andreorto98/thermal_characterization_Rayleigh)]
 
 
@@ -65,10 +68,10 @@ Graduated **110/110 cum laude**
 ## Research Visits
 
 - **Institute of Neuroinformatics (UZH & ETH Zurich)** (2024)
-  Neuromorphic SNN implementation with Prof. Giacomo Indiveri
+  Neuromorphic SNN implementation with Prof. [Giacomo Indiveri](https://scholar.google.com/citations?user=kdHjCAMAAAAJ&hl=it&oi=ao)
 
 - **Forschungszentrum Jülich – Peter Grünberg Institute** (2025)
-  Machine learning pipelines and hybrid architectures with Prof. Emre Neftci
+  Machine learning pipelines and hybrid architectures with Prof. [Emre Neftci](https://scholar.google.com/citations?user=yYT6jtkAAAAJ&hl=it&oi=ao)
 
 ---
 
@@ -86,7 +89,7 @@ Graduated **110/110 cum laude**
 
 Invited Speaker
 
-- **NeuroBridge Symposium on Touch Science and Engineering (2026)**
+- **NeuroBridge Symposium on Touch Science and Engineering - Pisa (2026)**
 - **Dynamics & Complexity – Pisa (2024)**
 
 ---
