@@ -16,10 +16,9 @@ Most of the research code I contribute to is released through the [NeuroRobotic 
 ---
 
 ## Research Interests
-
-- Neural dynamics, timescales and computation in biological and artificial networks
-- Efficient sequence models: spiking networks, state-space models, temporal convolutions
+- Efficient sequence models: spiking networks, state-space models, temporal convolutions, transformers for biosignal decoding and robotic sensing
 - Neuromorphic and edge deployment of neural networks
+- Neural dynamics, timescales and computation in biological and artificial networks
 - Decoding of biosignals (sEMG) and analysis of neural recordings
 - Tactile and multimodal sensing for robotic perception and manipulation
 - Model-driven experiments: from in silico predictions to psychophysics
